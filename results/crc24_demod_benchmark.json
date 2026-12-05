@@ -1,0 +1,9 @@
+{
+  "total_verified_frames": 404,
+  "hard_decision_exact_frames": 384,
+  "soft_decision_1bit_recovered_frames": 20,
+  "recovery_gain_pct": 5.21,
+  "df11_all_call_frames": 225,
+  "df17_df18_adsb_frames": 179,
+  "mean_bit_energy_margin": 1.1634
+}
