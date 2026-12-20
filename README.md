@@ -14,3 +14,11 @@ A digital communications and error-control coding benchmark in **Python & NumPy*
 * `scripts/ppm_crc24_benchmark.py` — Extracts live 2-PPM symbol eye traces, bit energy confidence margins, and CRC-24 syndrome recovery statistics.
 * `results/crc24_demod_benchmark.json` — Quantitative demodulator yield and bit-confidence metrics.
 * `results/ppm_crc24_benchmark_dashboard.png` — 4-panel eye diagram, bit margin histogram, CRC recovery gain, and downlink format chart.
+
+---
+
+## Author & License
+
+- **Author:** Shahnawaz Khurram — Principal RF & DSP Engineer
+- **Organization:** [Signal Research Lab](https://github.io)
+- **License:** MIT License (`Copyright (c) 2026 Shahnawaz Khurram — Signal Research Lab`)
