@@ -25,4 +25,4 @@ A digital communications and error-control coding benchmark in **Python & NumPy*
 
 ## Consulting, Custom R&D & Collaboration
 
-![Signal Research Lab — Consulting & Collaboration](https://github.com/signalresearchlab-dotcom)
+![Signal Research Lab — Consulting & Collaboration](https://raw.githubusercontent.com/signalresearchlab-dotcom/mode-s-crc24-pulse-demodulator-benchmark/main/SIGNAL_RESEARCH_LAB_SERVICES.png)
